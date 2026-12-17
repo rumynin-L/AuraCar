@@ -1,0 +1,8 @@
+{
+    "AssemblyPET": {
+        "BodyId": 23,
+        "MeshPath": "AssemblyPET.AssemblyPET",
+        "HideWheels": true,
+        "HideTrails": false
+    }
+}

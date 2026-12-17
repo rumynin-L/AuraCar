@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# BakkesMod plugin from upstream (https://github.com/smallest-cock/CustomCar/releases)
+/CustomCar.dll
+/install.bat
+
+# Third-party tools (download them yourself, see README)
+tools/umodel
+tools/umodel.exe
+tools/*.zip
+
+# Game assets extracted from Rocket League / Psyonix — NEVER commit these
+build/octane_ref/
+build/lh_ref/
+build/octane_*.txt
+build/octane_*.json
+build/octane_*.bin
+build/new_names.txt
+
+# Intermediate / regenerable pipeline artifacts
+build/assembly_raw.obj
+build/*.fbx
+build/*.fbm/
+build/*.psk
+build/pet_dump/
+build/*.orig
+build/*.freeze-*.upk
+
+# Distribution archive -> publish it as a GitHub Release instead
+AssemblyPET-customcar.zip
+
+# Editor / OS junk
+*.bak
+*~
+.DS_Store
